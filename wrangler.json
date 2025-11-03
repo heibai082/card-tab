@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "card-tab",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "923fca07-2b7f-4c81-ae4a-eb7fced02987",
+      "database_name": "CARD_ORDER"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
